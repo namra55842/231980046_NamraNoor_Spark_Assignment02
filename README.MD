@@ -2,8 +2,8 @@
 
 ## Student Information
 
-- Name: YOUR NAME
-- Roll Number: YOUR ROLL NUMBER
+- Name: Namra Noor
+- Roll Number: 231980046
 - Course: Big Data Analytics (DS-313)
 - Assignment: Assignment #3
 - University: GIFT University
